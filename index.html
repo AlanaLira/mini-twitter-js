@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mini Twitter</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Mini Twitter</h1>
+
+    <input 
+      type="text" 
+      id="username" 
+      placeholder="Usuário"
+    >
+
+    <textarea 
+      id="content" 
+      placeholder="Digite seu post"
+    ></textarea>
+
+    <button onclick="addPost()">
+      Publicar
+    </button>
+
+    <div id="posts"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

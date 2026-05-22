@@ -1,0 +1,56 @@
+body{
+  font-family: Arial;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+.container{
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1{
+  text-align: center;
+}
+
+input,
+textarea,
+button{
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  box-sizing: border-box;
+}
+
+textarea{
+  resize: none;
+  height: 100px;
+}
+
+button{
+  cursor: pointer;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 5px;
+}
+
+button:hover{
+  background: #555;
+}
+
+.post{
+  background: #eee;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.post button{
+  width: auto;
+  margin-right: 5px;
+  margin-top: 5px;
+}
